@@ -40,7 +40,7 @@ I'm Soumyajit, a third-year CSE (AI/ML) student at Heritage Institute of Technol
 <table>
   <tr>
     <td>
-      <a href="https://github.com/Nebulyn-Labs/MediFlow">
+      <a href="https://github.com/Nebulyn-Labs/MediFlow/pulls?q=is%3Apr+author%3ASoumyajitttt">
         <img src="https://img.shields.io/badge/MediFlow-Nebulyn--Labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="MediFlow" />
       </a>
       <br />
