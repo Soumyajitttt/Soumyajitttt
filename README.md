@@ -44,14 +44,14 @@ I'm Soumyajit, a third-year CSE (AI/ML) student at Heritage Institute of Technol
         <img src="https://img.shields.io/badge/MediFlow-Nebulyn--Labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="MediFlow" />
       </a>
       <br />
-      <img src="https://img.shields.io/badge/Contributions_in_2026-4-2EA043?style=flat-square" alt="4 contributions in MediFlow" />
+      <img src="https://img.shields.io/badge/Commits_in_2026-4-2EA043?style=flat-square" alt="4 contributions in MediFlow" />
     </td>
     <td>
       <a href="https://github.com/Nebulyn-Labs/MediFlow/pulls?q=is%3Apr+author%3ASoumyajitttt">
         <img src="https://img.shields.io/badge/PrepPilot-Canopus--Labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="PrepPilot" />
       </a>
       <br />
-      <img src="https://img.shields.io/badge/Contributions_in_2026-6-2EA043?style=flat-square" alt="6 contributions in PrepPilot" />
+      <img src="https://img.shields.io/badge/Commits_in_2026-6-2EA043?style=flat-square" alt="6 contributions in PrepPilot" />
     </td>
   </tr>
 </table>
